@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🐾 Banco de Dados Relacional — Clínica Veterinária VidaPet
+# 🐾 Tratamento, Modelagem e Análise de Dados — Clínica Veterinária
 
-**Modelagem Conceitual (MER), Modelo Físico (DER) e 10 Consultas Analíticas em MySQL para Gestão Clínica e Financeira**
+**Estruturação, Higienização, Modelagem Relacional (MER/DER) e 10 Consultas Analíticas em MySQL para Gestão Clínica e Financeira**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white)
