@@ -1,0 +1,314 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0">
+  <diagram id="mer_clinica_vidapet" name="MER Conceitual - Clinica VidaPet">
+    <mxGraphModel dx="1192" dy="645" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="titulo" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#1A365D;" value="MODELO ENTIDADE-RELACIONAMENTO (MER CONCEITUAL)&lt;br&gt;Clinica Veterinaria VidaPet — P2 Adrielly Menezes Viana" vertex="1">
+          <mxGeometry height="40" width="750" x="450" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legenda_box" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFFBEB;strokeColor=#D97706;fontSize=11;align=left;spacingLeft=10;" value="LEGENDA CONCEITUAL:&#xa;• Retângulo Simples: Entidade Forte&#xa;• Retângulo Duplo: Entidade Fraca&#xa;• Losango: Relacionamento&#xa;• Linha Dupla / (1,n): Participação Total (Obrigatória)&#xa;• Linha Simples / (0,n): Participação Parcial (Opcional)&#xa;• Oval Sublinhado: Atributo Identificador (Chave Primária)" vertex="1">
+          <mxGeometry height="110" width="340" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_proprietario" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=13;fillColor=#EBF8FF;strokeColor=#3182CE;strokeWidth=2;" value="PROPRIETARIO" vertex="1">
+          <mxGeometry height="50" width="140" x="80" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="at_prop_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#4A5568;" value="&lt;u&gt;id_proprietario&lt;/u&gt;" vertex="1">
+          <mxGeometry height="35" width="90" x="20" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_prop_id" edge="1" parent="1" source="at_prop_id" style="endArrow=none;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;" target="ent_proprietario">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_prop_nome" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#4A5568;" value="nome" vertex="1">
+          <mxGeometry height="35" width="70" x="120" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_prop_nome" edge="1" parent="1" source="at_prop_nome" style="endArrow=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;" target="ent_proprietario">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_prop_cpf" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#4A5568;" value="cpf (UK)" vertex="1">
+          <mxGeometry height="35" width="70" x="200" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_prop_cpf" edge="1" parent="1" source="at_prop_cpf" style="endArrow=none;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;" target="ent_proprietario">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_prop_tel" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#4A5568;" value="telefone" vertex="1">
+          <mxGeometry height="35" width="70" x="10" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_prop_tel" edge="1" parent="1" source="at_prop_tel" style="endArrow=none;html=1;entryX=0.2;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;" target="ent_proprietario">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_prop_email" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#4A5568;" value="email" vertex="1">
+          <mxGeometry height="35" width="65" x="90" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_prop_email" edge="1" parent="1" source="at_prop_email" style="endArrow=none;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;" target="ent_proprietario">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_prop_end" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;fillColor=#F7FAFC;strokeColor=#4A5568;" value="endereco (comp.)" vertex="1">
+          <mxGeometry height="35" width="95" x="170" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_prop_end" edge="1" parent="1" source="at_prop_end" style="endArrow=none;html=1;entryX=0.8;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;" target="ent_proprietario">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_possui" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;fillColor=#FEFCBF;strokeColor=#B7791F;" value="POSSUI" vertex="1">
+          <mxGeometry height="60" width="100" x="280" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_prop_possui" edge="1" parent="1" source="ent_proprietario" style="endArrow=none;html=1;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="rel_possui" value="(1, n) [Total]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_animal" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=13;fillColor=#EBF8FF;strokeColor=#3182CE;strokeWidth=2;" value="ANIMAL" vertex="1">
+          <mxGeometry height="50" width="130" x="440" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_possui_animal" edge="1" parent="1" source="rel_possui" style="endArrow=none;html=1;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="ent_animal" value="(1, 1) [Total]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_an_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#4A5568;" value="&lt;u&gt;id_animal&lt;/u&gt;" vertex="1">
+          <mxGeometry height="35" width="80" x="380" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_an_id" edge="1" parent="1" source="at_an_id" style="endArrow=none;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;" target="ent_animal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_an_nome" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#4A5568;" value="nome" vertex="1">
+          <mxGeometry height="35" width="65" x="470" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_an_nome" edge="1" parent="1" source="at_an_nome" style="endArrow=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;" target="ent_animal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_an_esp" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;fillColor=#FFFFFF;strokeColor=#4A5568;" value="especie, raca, sexo" vertex="1">
+          <mxGeometry height="35" width="110" x="540" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_an_esp" edge="1" parent="1" source="at_an_esp" style="endArrow=none;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;" target="ent_animal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_an_chip" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;fillColor=#FFFFFF;strokeColor=#4A5568;" value="microchip (UK opc)" vertex="1">
+          <mxGeometry height="35" width="110" x="430" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_an_chip" edge="1" parent="1" source="at_an_chip" style="endArrow=none;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;" target="ent_animal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_atende" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;fillColor=#FEFCBF;strokeColor=#B7791F;" value="ATENDE" vertex="1">
+          <mxGeometry height="60" width="90" x="640" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_animal_atende" edge="1" parent="1" source="ent_animal" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="rel_atende" value="(0, n) [Parcial]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_consulta" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=13;fillColor=#EBF8FF;strokeColor=#3182CE;strokeWidth=2;" value="CONSULTA" vertex="1">
+          <mxGeometry height="50" width="130" x="800" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_atende_consulta" edge="1" parent="1" source="rel_atende" style="endArrow=none;html=1;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="ent_consulta" value="(1, 1) [Total]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_con_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#4A5568;" value="&lt;u&gt;id_consulta&lt;/u&gt;" vertex="1">
+          <mxGeometry height="35" width="85" x="740" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_con_id" edge="1" parent="1" source="at_con_id" style="endArrow=none;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;" target="ent_consulta">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_con_dados" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;fillColor=#FFFFFF;strokeColor=#4A5568;" value="data_hora, peso, temp" vertex="1">
+          <mxGeometry height="35" width="120" x="830" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_con_dados" edge="1" parent="1" source="at_con_dados" style="endArrow=none;html=1;entryX=0.6;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;" target="ent_consulta">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_con_clin" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;fillColor=#FFFFFF;strokeColor=#4A5568;" value="queixa, diagn, valor, status" vertex="1">
+          <mxGeometry height="35" width="140" x="780" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_con_clin" edge="1" parent="1" source="at_con_clin" style="endArrow=none;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;" target="ent_consulta">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_realiza" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;fillColor=#FEFCBF;strokeColor=#B7791F;" value="REALIZA" vertex="1">
+          <mxGeometry height="60" width="90" x="1000" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_con_realiza" edge="1" parent="1" source="ent_consulta" style="endArrow=none;html=1;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="rel_realiza" value="(1, 1) [Total]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_veterinario" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=13;fillColor=#EBF8FF;strokeColor=#3182CE;strokeWidth=2;" value="VETERINARIO" vertex="1">
+          <mxGeometry height="50" width="130" x="1160" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_realiza_vet" edge="1" parent="1" source="rel_realiza" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="ent_veterinario" value="(0, n) [Parcial]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_vet_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#4A5568;" value="&lt;u&gt;id_veterinario&lt;/u&gt;" vertex="1">
+          <mxGeometry height="35" width="90" x="1100" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_vet_id" edge="1" parent="1" source="at_vet_id" style="endArrow=none;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;" target="ent_veterinario">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_vet_crmv" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;fillColor=#FFFFFF;strokeColor=#4A5568;" value="crmv (UK), nome" vertex="1">
+          <mxGeometry height="35" width="105" x="1195" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_vet_crmv" edge="1" parent="1" source="at_vet_crmv" style="endArrow=none;html=1;entryX=0.6;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;" target="ent_veterinario">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_vet_contato" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;fillColor=#FFFFFF;strokeColor=#4A5568;" value="tel, email, ativo" vertex="1">
+          <mxGeometry height="35" width="100" x="1165" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_vet_contato" edge="1" parent="1" source="at_vet_contato" style="endArrow=none;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;" target="ent_veterinario">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_tem_esp" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;fillColor=#FEFCBF;strokeColor=#B7791F;" value="POSSUI_ESP" vertex="1">
+          <mxGeometry height="60" width="100" x="1350" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_vet_tem_esp" edge="1" parent="1" source="ent_veterinario" style="endArrow=none;html=1;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="rel_tem_esp" value="(1, n) [Total]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_especializacao" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;fillColor=#EBF8FF;strokeColor=#3182CE;strokeWidth=2;" value="ESPECIALIZACAO" vertex="1">
+          <mxGeometry height="50" width="120" x="1500" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_esp_rel" edge="1" parent="1" source="rel_tem_esp" style="endArrow=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="ent_especializacao" value="(0, n) [Parcial]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_esp_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;fillColor=#FFFFFF;strokeColor=#4A5568;" value="&lt;u&gt;id_especializacao&lt;/u&gt;" vertex="1">
+          <mxGeometry height="35" width="100" x="1465" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_esp_id" edge="1" parent="1" source="at_esp_id" style="endArrow=none;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;" target="ent_especializacao">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_esp_nome" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;fillColor=#FFFFFF;strokeColor=#4A5568;" value="nome (UK)" vertex="1">
+          <mxGeometry height="35" width="75" x="1570" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_esp_nome" edge="1" parent="1" source="at_esp_nome" style="endArrow=none;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;" target="ent_especializacao">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_gera_presc" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;fillColor=#FEFCBF;strokeColor=#B7791F;" value="GERA" vertex="1">
+          <mxGeometry height="55" width="90" x="820" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_con_gera" edge="1" parent="1" source="ent_consulta" style="endArrow=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="rel_gera_presc" value="(0, 1) [Parcial]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_prescricao" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;fillColor=#EBF8FF;strokeColor=#3182CE;strokeWidth=2;" value="PRESCRICAO" vertex="1">
+          <mxGeometry height="45" width="120" x="805" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_gera_presc" edge="1" parent="1" source="rel_gera_presc" style="endArrow=none;html=1;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="ent_prescricao" value="(1, 1) [Total]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_presc_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;fillColor=#FFFFFF;strokeColor=#4A5568;" value="&lt;u&gt;id_prescricao&lt;/u&gt;" vertex="1">
+          <mxGeometry height="35" width="85" x="700" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_presc_id" edge="1" parent="1" source="at_presc_id" style="endArrow=none;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="ent_prescricao">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_contem" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;fillColor=#FEFCBF;strokeColor=#B7791F;" value="CONTEM" vertex="1">
+          <mxGeometry height="55" width="90" x="820" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_presc_contem" edge="1" parent="1" source="ent_prescricao" style="endArrow=none;html=1;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="rel_contem" value="(1, n) [Total]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_item_presc" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=11;fillColor=#EDF2F7;strokeColor=#4A5568;strokeWidth=3;" value="ITEM_PRESCRICAO" vertex="1">
+          <mxGeometry height="45" width="140" x="795" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_contem_item" edge="1" parent="1" source="rel_contem" style="endArrow=none;html=1;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="ent_item_presc" value="(1, 1) [Total]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_item_dados" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;fillColor=#FFFFFF;strokeColor=#4A5568;" value="&lt;u&gt;id_item&lt;/u&gt;, medicamento, dose, freq, duracao, via" vertex="1">
+          <mxGeometry height="35" width="230" x="750" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_item" edge="1" parent="1" source="at_item_dados" style="endArrow=none;html=1;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_item_presc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_solicita" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;fillColor=#FEFCBF;strokeColor=#B7791F;" value="SOLICITA" vertex="1">
+          <mxGeometry height="55" width="90" x="970" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_con_solicita" edge="1" parent="1" source="ent_consulta" style="endArrow=none;html=1;exitX=0.8;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="rel_solicita" value="(0, n) [Parcial]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_exame" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;fillColor=#EBF8FF;strokeColor=#3182CE;strokeWidth=2;" value="EXAME" vertex="1">
+          <mxGeometry height="45" width="110" x="960" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_solicita_exame" edge="1" parent="1" source="rel_solicita" style="endArrow=none;html=1;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="ent_exame" value="(1, 1) [Total]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_exame_dados" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=9;fillColor=#FFFFFF;strokeColor=#4A5568;" value="&lt;u&gt;id_exame&lt;/u&gt;, tipo, lab, data_solic, data_res, resultado" vertex="1">
+          <mxGeometry height="40" width="190" x="920" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_exame" edge="1" parent="1" source="at_exame_dados" style="endArrow=none;html=1;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_exame">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_internado" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fillColor=#FEFCBF;strokeColor=#B7791F;" value="FICA_INTERNADO" vertex="1">
+          <mxGeometry height="60" width="130" x="440" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_an_internado" edge="1" parent="1" source="ent_animal" style="endArrow=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="rel_internado" value="(0, n) [Parcial]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_internacao" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;fillColor=#EBF8FF;strokeColor=#3182CE;strokeWidth=2;" value="INTERNACAO" vertex="1">
+          <mxGeometry height="50" width="120" x="445" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_rel_internacao" edge="1" parent="1" source="rel_internado" style="endArrow=none;html=1;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="ent_internacao" value="(1, 1) [Total]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_inter_dados" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=9;fillColor=#FFFFFF;strokeColor=#4A5568;" value="&lt;u&gt;id_internacao&lt;/u&gt;, motivo, diaria, entrada, saida" vertex="1">
+          <mxGeometry height="35" width="190" x="410" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_inter" edge="1" parent="1" source="at_inter_dados" style="endArrow=none;html=1;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_internacao">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_resp_inter" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fillColor=#FEFCBF;strokeColor=#B7791F;" value="RESPONSAVEL" vertex="1">
+          <mxGeometry height="60" width="110" x="1170" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_vet_resp" edge="1" parent="1" source="ent_veterinario" style="endArrow=none;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;labelBackgroundColor=#FFFFFF;" target="rel_resp_inter" value="(0, n) [Parcial]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_resp_inter" edge="1" parent="1" source="rel_resp_inter" style="endArrow=none;html=1;strokeWidth=2;exitX=0;exitY=0.5;entryX=1;entryY=0.5;labelBackgroundColor=#FFFFFF;" target="ent_internacao" value="(1, 1) [Total]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_orig_inter" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=9;fontStyle=1;fillColor=#FEFCBF;strokeColor=#B7791F;" value="ORIGINA_INT" vertex="1">
+          <mxGeometry height="50" width="90" x="640" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_con_orig_int" edge="1" parent="1" source="ent_consulta" style="endArrow=none;html=1;exitX=0.2;exitY=1;entryX=1;entryY=0;labelBackgroundColor=#FFFFFF;" target="rel_orig_inter" value="(0, 1)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_orig_inter_internacao" edge="1" parent="1" source="rel_orig_inter" style="endArrow=none;html=1;exitX=0;exitY=1;entryX=1;entryY=0.2;labelBackgroundColor=#FFFFFF;" target="ent_internacao" value="(0, 1)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_vacinacao" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;fillColor=#EBF8FF;strokeColor=#3182CE;strokeWidth=2;" value="VACINACAO" vertex="1">
+          <mxGeometry height="50" width="120" x="220" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_an_vac" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fillColor=#FEFCBF;strokeColor=#B7791F;" value="RECEBE_VACINA" vertex="1">
+          <mxGeometry height="60" width="110" x="290" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_an_vac" edge="1" parent="1" source="ent_animal" style="endArrow=none;html=1;exitX=0.2;exitY=1;entryX=0.7;entryY=0;labelBackgroundColor=#FFFFFF;" target="rel_an_vac" value="(0, n)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_rel_vacinacao" edge="1" parent="1" source="rel_an_vac" style="endArrow=none;html=1;strokeWidth=2;exitX=0.3;exitY=1;entryX=0.6;entryY=0;labelBackgroundColor=#FFFFFF;" target="ent_vacinacao" value="(1, 1) [Total]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_vac_dados" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=9;fillColor=#FFFFFF;strokeColor=#4A5568;" value="&lt;u&gt;id_vacinacao&lt;/u&gt;, data_aplic, lote, dose, data_reforco" vertex="1">
+          <mxGeometry height="35" width="200" x="180" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_vac" edge="1" parent="1" source="at_vac_dados" style="endArrow=none;html=1;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_vacinacao">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_vacina" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;fillColor=#EBF8FF;strokeColor=#3182CE;strokeWidth=2;" value="VACINA" vertex="1">
+          <mxGeometry height="50" width="100" x="40" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_tipo_vacina" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fillColor=#FEFCBF;strokeColor=#B7791F;" value="DO_TIPO" vertex="1">
+          <mxGeometry height="60" width="60" x="150" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_vacina_tipo" edge="1" parent="1" source="ent_vacina" style="endArrow=none;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;labelBackgroundColor=#FFFFFF;" target="rel_tipo_vacina" value="(0, n)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_tipo_vacinacao" edge="1" parent="1" source="rel_tipo_vacina" style="endArrow=none;html=1;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;labelBackgroundColor=#FFFFFF;" target="ent_vacinacao" value="(1, 1) [Total]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="at_vac_cat" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=9;fillColor=#FFFFFF;strokeColor=#4A5568;" value="&lt;u&gt;id_vacina&lt;/u&gt;, nome, fabricante, doencas" vertex="1">
+          <mxGeometry height="35" width="160" x="10" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_at_vac_cat" edge="1" parent="1" source="at_vac_cat" style="endArrow=none;html=1;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_vacina">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_aplica_vac" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fillColor=#FEFCBF;strokeColor=#B7791F;" value="APLICA" vertex="1">
+          <mxGeometry height="50" width="90" x="235" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_vacinacao_aplica" edge="1" parent="1" source="ent_vacinacao" style="endArrow=none;html=1;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;labelBackgroundColor=#FFFFFF;" target="rel_aplica_vac" value="(1, 1)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_aplica_vet" edge="1" parent="1" source="rel_aplica_vac" style="endArrow=none;html=1;exitX=1;exitY=0.5;entryX=0.2;entryY=1;labelBackgroundColor=#FFFFFF;" target="ent_veterinario" value="(0, n)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1190" y="725" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

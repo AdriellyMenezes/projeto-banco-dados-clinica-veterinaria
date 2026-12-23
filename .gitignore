@@ -1,0 +1,23 @@
+# Sistema Operacional e Temporários
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+*.bak
+~$*
+
+# Logs e dumps locais de banco de dados
+*.log
+*.dump
+*.sql.gz
+
+# Variáveis de ambiente e credenciais
+.env
+.env.local
+*.pem
+*.key
+
+# Dados sensíveis ou confidenciais
+dados/privado/
+dados/*confidencial*
